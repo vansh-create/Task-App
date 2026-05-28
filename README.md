@@ -1,16 +1,70 @@
-# React + Vite
+# 📝 Task Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and clean Task Management Web Application built with **React + Vite + Tailwind CSS**.
 
-Currently, two official plugins are available:
+This project was created as a practice application to explore and understand the core concepts of **React Hooks**, especially:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* `useState`
+* Props
+* Component communication
 
-## React Compiler
+The app allows users to:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✨ Add a task title
+✨ Add a task description
+✨ View tasks in a beautiful notepad-style interface
+✨ Delete completed tasks
+✨ Experience a fully responsive and minimal UI
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Tech Stack
+
+* React JS
+* Vite
+* Tailwind CSS
+* JavaScript
+
+---
+
+## 🎯 Purpose of This Project
+
+This application was built mainly for learning and practicing React fundamentals through building real projects instead of only watching tutorials.
+
+The focus was on:
+
+* State management using `useState`
+* Passing data with Props
+* Dynamic rendering
+* Handling user input
+* Task creation & deletion logic
+* Responsive UI design with Tailwind CSS
+
+---
+
+## 💡 Features
+
+* Clean and modern UI
+* Sticky note / notepad inspired task cards
+* Add & delete tasks instantly
+* Responsive design
+* Beginner-friendly project structure
+
+---
+
+## 🛠️ Installation
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## 📚 Learning Approach
+
+> “The best way to learn is by building.”
+
+This small project helped me understand how React components communicate with each other and how state updates re-render the UI dynamically.
+
+#learnbybuilding 🚀
