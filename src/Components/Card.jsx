@@ -1,7 +1,16 @@
 import React from "react";
 import Dot from "../Components/Dot";
 
-const Card = ({ title, description }) => {
+const Card = ({ data, id, title, description, setTask }) => {
+
+  const deleted = () => {
+    const newData = data.filter((_, index) => {
+      return index !== id;
+    });
+
+    setTask(newData)
+  };
+
   return (
     <div className="bg-[#f6f5df] flex flex-col justify-between rounded-lg w-50 h-70 px-2 pb-2 text-black overflow-clip">
       <div className="flex justify-evenly mt-1">
@@ -19,7 +28,10 @@ const Card = ({ title, description }) => {
       <p className="h-[60%] font-medium text-gray-600 overflow-y-scroll ">
         {description}
       </p>
-      <button className="bg-red-500 cursor-pointer hover:bg-red-600 text-white py-1 rounded-lg">
+      <button
+        onClick={deleted}
+        className="bg-red-500 cursor-pointer hover:bg-red-600 text-white py-1 rounded-lg"
+      >
         Delete
       </button>
     </div>

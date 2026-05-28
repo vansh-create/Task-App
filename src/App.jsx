@@ -9,7 +9,7 @@ const App = () => {
     <div className='bg-[#0D0F11] text-white max-w-full h-screen flex'>
       <Section1 Task={Task}
       setTask={setTask} />
-      <Section2 Task={Task}/>
+      <Section2  setTask={setTask} Task={Task}/>
     </div>
   )
 }

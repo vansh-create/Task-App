@@ -1,10 +1,6 @@
 [
   {
-    "title": "Task 1",
+    "title": "Demo Task",
     "description": "Complete React project"
-  },
-  {
-    "title": "Task 2",
-    "description": "Learn Tailwind"
   }
 ]
