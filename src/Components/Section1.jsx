@@ -1,21 +1,20 @@
 import React, { useState } from "react";
 
-
-const Section1 = ({Task, setTask}) => {
+const Section1 = ({ Task, setTask }) => {
   const [Title, setTitle] = useState("");
   const [Description, setDescription] = useState("");
 
-
   function taskHandle() {
+    if (Title.trim() !== "" && Description.trim() !== "") {
+      const newTask = {
+        title: Title,
+        description: Description,
+      };
 
-    const newTask = {
-      title: Title,
-      description: Description,
-    };
-
-    setTask([...Task, newTask]);
-    setDescription("");
-    setTitle("");
+      setTask([...Task, newTask]);
+      setDescription("");
+      setTitle("");
+    }
   }
 
   return (
