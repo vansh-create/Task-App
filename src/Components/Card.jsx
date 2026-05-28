@@ -12,7 +12,7 @@ const Card = ({ data, id, title, description, setTask }) => {
   };
 
   return (
-    <div className="bg-[#f6f5df] flex flex-col justify-between rounded-lg w-50 h-70 px-2 pb-2 text-black overflow-clip">
+    <div className="bg-[#f6f5df] flex flex-col justify-between rounded-lg h-50 w-35 md:h-55 lg:w-50 lg:h-70 px-2 pb-2 text-black overflow-clip">
       <div className="flex justify-evenly mt-1">
         <Dot />
         <Dot />

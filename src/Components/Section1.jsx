@@ -18,7 +18,7 @@ const Section1 = ({ Task, setTask }) => {
   }
 
   return (
-    <div className="w-1/2 h-full flex flex-col gap-4 border-white border-r-2 p-6">
+    <div className="md:w-1/2 h-full flex flex-col gap-4 border-white md:border-r-2 p-6">
       <h1 className="text-4xl font-bold">Add Notes</h1>
       <input
         value={Title}
