@@ -2,13 +2,12 @@ import React from "react";
 import Dot from "../Components/Dot";
 
 const Card = ({ data, id, title, description, setTask }) => {
-
   const deleted = () => {
     const newData = data.filter((_, index) => {
       return index !== id;
     });
 
-    setTask(newData)
+    setTask(newData);
   };
 
   return (
